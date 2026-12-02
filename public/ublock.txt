@@ -1,5 +1,5 @@
 ! Title: Japanese Matome Blog Blocklist
-! Last modified: 2026-12-01T08:32:25.304Z
+! Last modified: 2026-12-02T15:07:38.660Z
 ! Expires: 7 days
 ! Homepage: https://github.com/vulturejp/jp-matome-blocklist
 ||1000mg.jp^
@@ -22,7 +22,6 @@
 ||aatyu.livedoor.blog^
 ||abroadch.com^
 ||agemasen.com^
-||aichannell.blog.jp^
 ||airlinehonpo.blog.fc2.com^
 ||akankore.doorblog.jp^
 ||akb48matomemory.com^
@@ -360,6 +359,7 @@
 ||kokopyon.net^
 ||kokuani.blog.jp^
 ||kokunanmonomousu.com^
+||konatakona.blog.jp^
 ||konkatsuchan.doorblog.jp^
 ||konkatu-kekkon.blog.jp^
 ||konnanewsnidekuwashita.com^
@@ -382,6 +382,7 @@
 ||latest-trendynews.com^
 ||lions-matome.com^
 ||livejupiter2.blog.jp^
+||lle1116.doorblog.jp^
 ||love-knowledge.com^
 ||lovelive-petitsoku.com^
 ||lovelive-ss.com^
@@ -427,7 +428,6 @@
 ||mirishita.2chblog.jp^
 ||mizuhonokuni2ch.com^
 ||moccosnoon.com^
-||mochidosukoi.blog.jp^
 ||moe-vip.com^
 ||moeasia.net^
 ||moerunihon.blog.jp^
@@ -472,7 +472,6 @@
 ||nantuka.blog119.fc2.com^
 ||nanyakoresokuhou.com^
 ||naroumatome.com^
-||neetyutaka.blog.jp^
 ||negisoku.com^
 ||neko-news.blog.jp^
 ||nekowan.com^
@@ -664,7 +663,6 @@
 ||thainokoe.com^
 ||tiugoku2nd.blog.jp^
 ||toku-log.com^
-||tokunaga-manga.blog.jp^
 ||toppogi-news.com^
 ||toraho.blog.jp^
 ||torasoku.blog.jp^
@@ -742,6 +740,7 @@
 ||xs278233.xsrv.jp^
 ||xxxkikimimixxx.blog.fc2.com^
 ||yabaibaiku.com^
+||yagov30.com^
 ||yakiunoyakata.blog.jp^
 ||yaku-plus.com^
 ||yakyu-ban.blog.jp^
