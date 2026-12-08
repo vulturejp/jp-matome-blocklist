@@ -44,6 +44,7 @@ https://animanch.com/
 https://anime-no-umi.com/
 https://anime.logu.jp/
 https://animereact.hatenablog.com/
+http://animesoku.com/
 https://anitubu.com/
 https://aobatushin-kankore.doorblog.jp/
 http://apexheadline.com/
@@ -224,6 +225,7 @@ http://gunji.blog.jp/
 https://gunpla-news24.info/
 http://h-pon.doorblog.jp/
 https://h616r825.livedoor.blog/
+https://haebaragiyokocho.livedoor.blog/
 https://hagelicious.com/
 http://hamusoku.com/
 http://hannichigukoku.info/
@@ -333,7 +335,6 @@ http://kijonotakuhaibin.com/
 http://kijorabu.com/
 http://kijosoku.com/
 https://kijosokuho.com/
-https://kijoume.blog.jp/
 https://kijyomatome.com/
 http://kijyomita.com/
 http://kijyoryouran.livedoor.blog/
@@ -398,7 +399,6 @@ https://mania-of-football.com/
 https://manpukunews.blog.jp/
 http://marasoku.info/
 https://maru-sensor.com/
-https://marugoshideka.blog.jp/
 http://maruhorror.com/
 https://marutoo.com/
 https://mashlife.doorblog.jp/
@@ -425,6 +425,7 @@ https://minna-shitteta.com/
 https://mirishita.2chblog.jp/
 http://mizuhonokuni2ch.com/
 https://moccosnoon.com/
+https://mochidosukoi.blog.jp/
 http://moe-vip.com/
 https://moeasia.net/
 https://moerunihon.blog.jp/
@@ -470,6 +471,7 @@ https://nansoku.com/
 http://nantuka.blog119.fc2.com/
 https://nanyakoresokuhou.com/
 https://naroumatome.com/
+https://neetyutaka.blog.jp/
 https://negisoku.com/
 https://neko-news.blog.jp/
 https://nekowan.com/
@@ -497,6 +499,7 @@ https://nihonnonews.blog.jp/
 https://nijisanjinews.jp/
 https://nijitoraware.com/
 https://ningame-news.com/
+https://nippon-eyes.com/
 http://niwaka2pow.blog.fc2.com/
 http://nizigami.com/
 http://nmb48-mtm.com/
@@ -564,6 +567,7 @@ https://precurematome.com/
 https://prizzm.net/
 https://punpunpunta.livedoor.blog/
 https://rabitsokuhou.2chblog.jp/
+https://raicomichan.com/
 http://ramen2ch.com/
 https://red4-kaigaimatome.com/
 https://reddit-matome.com/
@@ -609,7 +613,6 @@ https://shiritimes.net/
 http://shitsumon-aru.net/
 https://shitsumonaru.com/
 https://shouginews.blog.jp/
-https://shoyusui.blog.jp/
 https://shuraba-matome.com/
 https://sinemanomatome.com/
 http://sisitama.blog.jp/
@@ -641,7 +644,6 @@ http://sumaburayasan.com/
 https://suresuta.jp/
 https://suropachi-line.com/
 http://sutekinakijo.com/
-https://suzu-pepe.blog.jp/
 https://suzusoku.blog.jp/
 https://switchsoku.com/
 http://syurabahazard.com/
@@ -662,6 +664,7 @@ http://teyvatsokuho.com/
 https://thainokoe.com/
 https://tiugoku2nd.blog.jp/
 https://toku-log.com/
+https://tokunaga-manga.blog.jp/
 https://toppogi-news.com/
 https://toraho.blog.jp/
 https://torasoku.blog.jp/
@@ -739,7 +742,6 @@ https://xresolutionx.livedoor.blog/
 http://xs278233.xsrv.jp/
 http://xxxkikimimixxx.blog.fc2.com/
 https://yabaibaiku.com/
-https://yagov30.com/
 https://yakiunoyakata.blog.jp/
 http://yaku-plus.com/
 https://yakyu-ban.blog.jp/
@@ -750,9 +752,11 @@ https://you1news.com/
 https://ysokuhou.blog.jp/
 https://yugioh-starlight.com/
 https://yukoku-ch.com/
+https://yuriton-garuon.blog.jp/
 https://yurugame.doorblog.jp/
 http://yurukuyaru.com/
 https://yurusoku-topics.blog.jp/
+https://yuukokunippon.com/
 https://yuuutunews66.com/
 https://zapatosu.com/
 https://zch-vip.com/

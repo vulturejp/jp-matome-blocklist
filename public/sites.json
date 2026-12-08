@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T00:16:00.297Z",
+  "generatedAt": "2026-12-08T06:06:49.110Z",
   "sites": [
     {
       "url": "https://1000mg.jp/",
@@ -407,6 +407,14 @@
       "sources": [
         "2channeler-list",
         "moudamepo-list"
+      ]
+    },
+    {
+      "url": "http://animesoku.com/",
+      "host": "animesoku.com",
+      "firstSeenAt": "2026-12-08T06:06:49.110Z",
+      "sources": [
+        "5chmm-allpost"
       ]
     },
     {
@@ -1999,6 +2007,14 @@
       ]
     },
     {
+      "url": "https://haebaragiyokocho.livedoor.blog/",
+      "host": "haebaragiyokocho.livedoor.blog",
+      "firstSeenAt": "2026-12-08T06:06:49.110Z",
+      "sources": [
+        "2channeler-list"
+      ]
+    },
+    {
       "url": "https://hagelicious.com/",
       "host": "hagelicious.com",
       "firstSeenAt": "2026-07-26T09:03:30.004Z",
@@ -2359,7 +2375,6 @@
       "firstSeenAt": "2026-06-14T10:12:56.631Z",
       "sources": [
         "2ch-c-sites",
-        "5chmm-allpost",
         "moudamepo-list"
       ]
     },
@@ -2610,7 +2625,6 @@
       "firstSeenAt": "2026-06-14T10:12:56.631Z",
       "sources": [
         "2ch-c-sites",
-        "5chmm-allpost",
         "moudamepo-list",
         "nullpoantenna-blogs"
       ]
@@ -2978,14 +2992,6 @@
       ]
     },
     {
-      "url": "https://kijoume.blog.jp/",
-      "host": "kijoume.blog.jp",
-      "firstSeenAt": "2026-12-07T00:16:00.297Z",
-      "sources": [
-        "5chmm-allpost"
-      ]
-    },
-    {
       "url": "https://kijyomatome.com/",
       "host": "kijyomatome.com",
       "firstSeenAt": "2026-06-14T10:07:41.065Z",
@@ -3331,7 +3337,6 @@
       "firstSeenAt": "2026-06-14T10:12:56.631Z",
       "sources": [
         "2ch-c-sites",
-        "5chmm-allpost",
         "moudamepo-list"
       ]
     },
@@ -3552,14 +3557,6 @@
       ]
     },
     {
-      "url": "https://marugoshideka.blog.jp/",
-      "host": "marugoshideka.blog.jp",
-      "firstSeenAt": "2026-11-03T23:24:49.816Z",
-      "sources": [
-        "5chmm-allpost"
-      ]
-    },
-    {
       "url": "http://maruhorror.com/",
       "host": "maruhorror.com",
       "firstSeenAt": "2026-07-26T09:03:30.004Z",
@@ -3651,7 +3648,8 @@
       "host": "matomeblade.com",
       "firstSeenAt": "2026-06-14T10:12:56.631Z",
       "sources": [
-        "2ch-c-sites"
+        "2ch-c-sites",
+        "5chmm-allpost"
       ]
     },
     {
@@ -3786,6 +3784,14 @@
         "2channeler-list",
         "moudamepo-list",
         "nullpoantenna-blogs"
+      ]
+    },
+    {
+      "url": "https://mochidosukoi.blog.jp/",
+      "host": "mochidosukoi.blog.jp",
+      "firstSeenAt": "2026-12-08T06:06:49.110Z",
+      "sources": [
+        "5chmm-allpost"
       ]
     },
     {
@@ -4178,6 +4184,14 @@
       ]
     },
     {
+      "url": "https://neetyutaka.blog.jp/",
+      "host": "neetyutaka.blog.jp",
+      "firstSeenAt": "2026-12-08T06:06:49.110Z",
+      "sources": [
+        "5chmm-allpost"
+      ]
+    },
+    {
       "url": "https://negisoku.com/",
       "host": "negisoku.com",
       "firstSeenAt": "2026-06-14T10:07:41.065Z",
@@ -4412,6 +4426,14 @@
       ]
     },
     {
+      "url": "https://nippon-eyes.com/",
+      "host": "nippon-eyes.com",
+      "firstSeenAt": "2026-12-08T06:06:49.110Z",
+      "sources": [
+        "2channeler-list"
+      ]
+    },
+    {
       "url": "http://niwaka2pow.blog.fc2.com/",
       "host": "niwaka2pow.blog.fc2.com",
       "firstSeenAt": "2026-06-14T10:19:44.880Z",
@@ -4616,7 +4638,6 @@
       "firstSeenAt": "2026-06-14T10:12:56.631Z",
       "sources": [
         "2ch-c-sites",
-        "5chmm-allpost",
         "moudamepo-list",
         "nullpoantenna-blogs"
       ]
@@ -5017,6 +5038,14 @@
         "moudamepo-list",
         "newmatoan-posts",
         "nullpoantenna-blogs"
+      ]
+    },
+    {
+      "url": "https://raicomichan.com/",
+      "host": "raicomichan.com",
+      "firstSeenAt": "2026-12-08T06:06:49.110Z",
+      "sources": [
+        "5chmm-allpost"
       ]
     },
     {
@@ -5423,14 +5452,6 @@
       ]
     },
     {
-      "url": "https://shoyusui.blog.jp/",
-      "host": "shoyusui.blog.jp",
-      "firstSeenAt": "2026-12-03T19:31:47.206Z",
-      "sources": [
-        "5chmm-allpost"
-      ]
-    },
-    {
       "url": "https://shuraba-matome.com/",
       "host": "shuraba-matome.com",
       "firstSeenAt": "2026-06-14T10:07:41.065Z",
@@ -5693,16 +5714,7 @@
       "host": "sutekinakijo.com",
       "firstSeenAt": "2026-06-14T10:11:57.184Z",
       "sources": [
-        "5chmm-allpost",
         "moudamepo-list"
-      ]
-    },
-    {
-      "url": "https://suzu-pepe.blog.jp/",
-      "host": "suzu-pepe.blog.jp",
-      "firstSeenAt": "2026-12-07T00:16:00.297Z",
-      "sources": [
-        "5chmm-allpost"
       ]
     },
     {
@@ -5877,6 +5889,14 @@
       "sources": [
         "2channeler-list",
         "moudamepo-list"
+      ]
+    },
+    {
+      "url": "https://tokunaga-manga.blog.jp/",
+      "host": "tokunaga-manga.blog.jp",
+      "firstSeenAt": "2026-12-08T06:06:49.110Z",
+      "sources": [
+        "5chmm-allpost"
       ]
     },
     {
@@ -6246,7 +6266,6 @@
         "2ch-c-sites",
         "2channeler-list",
         "2chmatome-sites",
-        "5chmm-allpost",
         "moudamepo-list",
         "newmatoan-posts",
         "nullpoantenna-blogs"
@@ -6573,14 +6592,6 @@
       ]
     },
     {
-      "url": "https://yagov30.com/",
-      "host": "yagov30.com",
-      "firstSeenAt": "2026-12-02T15:07:38.660Z",
-      "sources": [
-        "5chmm-allpost"
-      ]
-    },
-    {
       "url": "https://yakiunoyakata.blog.jp/",
       "host": "yakiunoyakata.blog.jp",
       "firstSeenAt": "2026-07-26T09:03:30.004Z",
@@ -6671,6 +6682,14 @@
       ]
     },
     {
+      "url": "https://yuriton-garuon.blog.jp/",
+      "host": "yuriton-garuon.blog.jp",
+      "firstSeenAt": "2026-12-08T06:06:49.110Z",
+      "sources": [
+        "moudamepo-list"
+      ]
+    },
+    {
       "url": "https://yurugame.doorblog.jp/",
       "host": "yurugame.doorblog.jp",
       "firstSeenAt": "2026-06-14T10:19:44.880Z",
@@ -6695,6 +6714,14 @@
       "firstSeenAt": "2026-07-26T09:03:30.004Z",
       "sources": [
         "wadaiantenna-blogs"
+      ]
+    },
+    {
+      "url": "https://yuukokunippon.com/",
+      "host": "yuukokunippon.com",
+      "firstSeenAt": "2026-12-08T06:06:49.110Z",
+      "sources": [
+        "moudamepo-list"
       ]
     },
     {
