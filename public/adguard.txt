@@ -1,5 +1,5 @@
 ! Title: Japanese Matome Blog Blocklist for AdGuard
-! Last modified: 2026-12-08T06:06:49.110Z
+! Last modified: 2026-12-09T03:45:37.474Z
 ! Expires: 7 days
 ||1000mg.jp^
 ||2-carat.net^
@@ -47,7 +47,6 @@
 ||anime-no-umi.com^
 ||anime.logu.jp^
 ||animereact.hatenablog.com^
-||animesoku.com^
 ||anitubu.com^
 ||aobatushin-kankore.doorblog.jp^
 ||apexheadline.com^
@@ -352,7 +351,6 @@
 ||kintore2018.blog.jp^
 ||kiramohu.com^
 ||kisslog2.com^
-||kitamuramichi.blog.jp^
 ||kitatouhoku-news.blog.jp^
 ||kitimama-matome.net^
 ||kitimonogatari.com^

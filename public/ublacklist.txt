@@ -44,7 +44,6 @@
 *://anime-no-umi.com/*
 *://anime.logu.jp/*
 *://animereact.hatenablog.com/*
-*://animesoku.com/*
 *://anitubu.com/*
 *://aobatushin-kankore.doorblog.jp/*
 *://apexheadline.com/*
@@ -349,7 +348,6 @@
 *://kintore2018.blog.jp/*
 *://kiramohu.com/*
 *://kisslog2.com/*
-*://kitamuramichi.blog.jp/*
 *://kitatouhoku-news.blog.jp/*
 *://kitimama-matome.net/*
 *://kitimonogatari.com/*
