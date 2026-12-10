@@ -44,6 +44,7 @@
 *://anime-no-umi.com/*
 *://anime.logu.jp/*
 *://animereact.hatenablog.com/*
+*://animesoku.com/*
 *://anitubu.com/*
 *://aobatushin-kankore.doorblog.jp/*
 *://apexheadline.com/*
@@ -51,7 +52,6 @@
 *://aramame.net/*
 *://arceus-sokuho.com/*
 *://arugamama-soccer.com/*
-*://asanosousaku.blog.jp/*
 *://asianoneta.blog.jp/*
 *://asukyann.blog.jp/*
 *://at-archives.com/*
@@ -379,6 +379,7 @@
 *://latest-trendynews.com/*
 *://lions-matome.com/*
 *://livejupiter2.blog.jp/*
+*://lle1116.doorblog.jp/*
 *://love-knowledge.com/*
 *://lovelive-petitsoku.com/*
 *://lovelive-ss.com/*

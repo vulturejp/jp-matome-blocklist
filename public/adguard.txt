@@ -1,5 +1,5 @@
 ! Title: Japanese Matome Blog Blocklist for AdGuard
-! Last modified: 2026-12-09T03:45:37.474Z
+! Last modified: 2026-12-10T07:38:34.494Z
 ! Expires: 7 days
 ||1000mg.jp^
 ||2-carat.net^
@@ -47,6 +47,7 @@
 ||anime-no-umi.com^
 ||anime.logu.jp^
 ||animereact.hatenablog.com^
+||animesoku.com^
 ||anitubu.com^
 ||aobatushin-kankore.doorblog.jp^
 ||apexheadline.com^
@@ -54,7 +55,6 @@
 ||aramame.net^
 ||arceus-sokuho.com^
 ||arugamama-soccer.com^
-||asanosousaku.blog.jp^
 ||asianoneta.blog.jp^
 ||asukyann.blog.jp^
 ||at-archives.com^
@@ -382,6 +382,7 @@
 ||latest-trendynews.com^
 ||lions-matome.com^
 ||livejupiter2.blog.jp^
+||lle1116.doorblog.jp^
 ||love-knowledge.com^
 ||lovelive-petitsoku.com^
 ||lovelive-ss.com^
