@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T09:14:52.875Z",
+  "generatedAt": "2026-12-12T09:36:59.534Z",
   "sites": [
     {
       "url": "https://1000mg.jp/",
@@ -174,14 +174,6 @@
       ]
     },
     {
-      "url": "https://aichannell.blog.jp/",
-      "host": "aichannell.blog.jp",
-      "firstSeenAt": "2026-12-11T09:14:52.875Z",
-      "sources": [
-        "5chmm-allpost"
-      ]
-    },
-    {
       "url": "http://airlinehonpo.blog.fc2.com/",
       "host": "airlinehonpo.blog.fc2.com",
       "firstSeenAt": "2026-06-14T10:19:44.880Z",
@@ -208,6 +200,7 @@
         "2ch-c-sites",
         "2channeler-list",
         "2chmatome-sites",
+        "5chmm-allpost",
         "moudamepo-list",
         "nullpoantenna-blogs"
       ]
@@ -358,14 +351,6 @@
       ]
     },
     {
-      "url": "https://anigeman.net/",
-      "host": "anigeman.net",
-      "firstSeenAt": "2026-07-26T09:03:30.004Z",
-      "sources": [
-        "2channeler-list"
-      ]
-    },
-    {
       "url": "http://anihatsu.com/",
       "host": "anihatsu.com",
       "firstSeenAt": "2026-06-14T10:12:56.631Z",
@@ -468,14 +453,6 @@
       ]
     },
     {
-      "url": "https://arugamama-soccer.com/",
-      "host": "arugamama-soccer.com",
-      "firstSeenAt": "2026-07-26T09:03:30.004Z",
-      "sources": [
-        "2channeler-list"
-      ]
-    },
-    {
       "url": "https://asianoneta.blog.jp/",
       "host": "asianoneta.blog.jp",
       "firstSeenAt": "2026-06-14T10:19:44.880Z",
@@ -491,14 +468,6 @@
       "firstSeenAt": "2026-07-26T09:03:30.004Z",
       "sources": [
         "nwantenna-blogs"
-      ]
-    },
-    {
-      "url": "https://at-archives.com/",
-      "host": "at-archives.com",
-      "firstSeenAt": "2026-07-26T09:03:30.004Z",
-      "sources": [
-        "2channeler-list"
       ]
     },
     {
@@ -737,7 +706,8 @@
       "host": "blog.esuteru.com",
       "firstSeenAt": "2026-07-26T09:03:30.004Z",
       "sources": [
-        "2chmatome-sites"
+        "2chmatome-sites",
+        "5chmm-allpost"
       ]
     },
     {
@@ -876,14 +846,6 @@
       ]
     },
     {
-      "url": "http://carpmiru.com/",
-      "host": "carpmiru.com",
-      "firstSeenAt": "2026-07-26T09:03:30.004Z",
-      "sources": [
-        "2channeler-list"
-      ]
-    },
-    {
       "url": "http://cggekijo.blog.fc2.com/",
       "host": "cggekijo.blog.fc2.com",
       "firstSeenAt": "2026-06-14T10:19:44.880Z",
@@ -949,14 +911,6 @@
     {
       "url": "http://chitama.blog.jp/",
       "host": "chitama.blog.jp",
-      "firstSeenAt": "2026-07-26T09:03:30.004Z",
-      "sources": [
-        "2channeler-list"
-      ]
-    },
-    {
-      "url": "http://chiwasoku.weblog.to/",
-      "host": "chiwasoku.weblog.to",
       "firstSeenAt": "2026-07-26T09:03:30.004Z",
       "sources": [
         "2channeler-list"
@@ -1075,14 +1029,6 @@
       "firstSeenAt": "2026-06-14T10:07:41.065Z",
       "sources": [
         "2ch-c-sites"
-      ]
-    },
-    {
-      "url": "https://databall.blog.jp/",
-      "host": "databall.blog.jp",
-      "firstSeenAt": "2026-07-26T09:03:30.004Z",
-      "sources": [
-        "2channeler-list"
       ]
     },
     {
@@ -1388,14 +1334,6 @@
       ]
     },
     {
-      "url": "https://ff14log.com/",
-      "host": "ff14log.com",
-      "firstSeenAt": "2026-07-26T09:03:30.004Z",
-      "sources": [
-        "2channeler-list"
-      ]
-    },
-    {
       "url": "http://ff14net.2chblog.jp/",
       "host": "ff14net.2chblog.jp",
       "firstSeenAt": "2026-06-14T10:19:44.880Z",
@@ -1494,7 +1432,6 @@
       "host": "footcalcio.com",
       "firstSeenAt": "2026-06-14T10:19:44.880Z",
       "sources": [
-        "2channeler-list",
         "moudamepo-list",
         "wadaiantenna-blogs"
       ]
@@ -1785,14 +1722,6 @@
       ]
     },
     {
-      "url": "http://getgossip24.blog.jp/",
-      "host": "getgossip24.blog.jp",
-      "firstSeenAt": "2026-07-26T09:03:30.004Z",
-      "sources": [
-        "2channeler-list"
-      ]
-    },
-    {
       "url": "https://gfoodd.com/",
       "host": "gfoodd.com",
       "firstSeenAt": "2026-06-14T10:07:41.065Z",
@@ -1822,7 +1751,6 @@
       "host": "giants-news.com",
       "firstSeenAt": "2026-06-14T10:11:57.184Z",
       "sources": [
-        "2channeler-list",
         "moudamepo-list"
       ]
     },
@@ -2083,8 +2011,7 @@
       "host": "hatarakuhijoshiki.livedoor.blog",
       "firstSeenAt": "2026-06-14T10:12:56.631Z",
       "sources": [
-        "2ch-c-sites",
-        "5chmm-allpost"
+        "2ch-c-sites"
       ]
     },
     {
@@ -2487,22 +2414,6 @@
       ]
     },
     {
-      "url": "http://jacklog.doorblog.jp/",
-      "host": "jacklog.doorblog.jp",
-      "firstSeenAt": "2026-07-26T09:03:30.004Z",
-      "sources": [
-        "2channeler-list"
-      ]
-    },
-    {
-      "url": "https://jannamusoku.com/",
-      "host": "jannamusoku.com",
-      "firstSeenAt": "2026-07-26T09:03:30.004Z",
-      "sources": [
-        "2channeler-list"
-      ]
-    },
-    {
       "url": "https://japan-reaction-real.blogspot.com/",
       "host": "japan-reaction-real.blogspot.com",
       "firstSeenAt": "2026-11-03T00:59:38.092Z",
@@ -2637,14 +2548,6 @@
       "sources": [
         "2channeler-list",
         "moudamepo-list"
-      ]
-    },
-    {
-      "url": "https://kaigai-japan.com/",
-      "host": "kaigai-japan.com",
-      "firstSeenAt": "2026-07-26T09:03:30.004Z",
-      "sources": [
-        "2channeler-list"
       ]
     },
     {
@@ -2881,14 +2784,6 @@
       ]
     },
     {
-      "url": "http://keyakizaka46dx.blog.jp/",
-      "host": "keyakizaka46dx.blog.jp",
-      "firstSeenAt": "2026-07-26T09:03:30.004Z",
-      "sources": [
-        "2channeler-list"
-      ]
-    },
-    {
       "url": "http://keyakizaka46matomemory.net/",
       "host": "keyakizaka46matomemory.net",
       "firstSeenAt": "2026-06-14T10:07:41.065Z",
@@ -2977,14 +2872,6 @@
       ]
     },
     {
-      "url": "https://kijoume.blog.jp/",
-      "host": "kijoume.blog.jp",
-      "firstSeenAt": "2026-12-11T09:14:52.875Z",
-      "sources": [
-        "5chmm-allpost"
-      ]
-    },
-    {
       "url": "https://kijyomatome.com/",
       "host": "kijyomatome.com",
       "firstSeenAt": "2026-06-14T10:07:41.065Z",
@@ -3014,7 +2901,6 @@
       "host": "kijyosama.com",
       "firstSeenAt": "2026-06-14T10:19:44.880Z",
       "sources": [
-        "2channeler-list",
         "moudamepo-list"
       ]
     },
@@ -3308,14 +3194,6 @@
       ]
     },
     {
-      "url": "https://kyousake.net/",
-      "host": "kyousake.net",
-      "firstSeenAt": "2026-07-26T09:03:30.004Z",
-      "sources": [
-        "2channeler-list"
-      ]
-    },
-    {
       "url": "http://kyousoku.net/",
       "host": "kyousoku.net",
       "firstSeenAt": "2026-06-14T10:12:56.631Z",
@@ -3381,14 +3259,6 @@
       ]
     },
     {
-      "url": "https://lle1116.doorblog.jp/",
-      "host": "lle1116.doorblog.jp",
-      "firstSeenAt": "2026-12-10T07:38:34.494Z",
-      "sources": [
-        "5chmm-allpost"
-      ]
-    },
-    {
       "url": "https://love-knowledge.com/",
       "host": "love-knowledge.com",
       "firstSeenAt": "2026-06-14T10:19:44.880Z",
@@ -3422,14 +3292,6 @@
       "firstSeenAt": "2026-06-14T10:19:44.880Z",
       "sources": [
         "nullpoantenna-blogs"
-      ]
-    },
-    {
-      "url": "http://lovelivesk.blog.jp/",
-      "host": "lovelivesk.blog.jp",
-      "firstSeenAt": "2026-07-26T09:03:30.004Z",
-      "sources": [
-        "2channeler-list"
       ]
     },
     {
@@ -3476,14 +3338,6 @@
         "2ch-c-sites",
         "5chmm-allpost",
         "moudamepo-list"
-      ]
-    },
-    {
-      "url": "http://manga-to-anime.net/",
-      "host": "manga-to-anime.net",
-      "firstSeenAt": "2026-07-26T09:03:30.004Z",
-      "sources": [
-        "2channeler-list"
       ]
     },
     {
@@ -3736,7 +3590,6 @@
       "firstSeenAt": "2026-06-14T10:19:44.880Z",
       "sources": [
         "2chmatome-sites",
-        "5chmm-allpost",
         "moudamepo-list",
         "nullpoantenna-blogs"
       ]
@@ -3766,14 +3619,6 @@
         "2ch-c-sites",
         "2channeler-list",
         "nwantenna-blogs"
-      ]
-    },
-    {
-      "url": "http://mizuhonokuni2ch.com/",
-      "host": "mizuhonokuni2ch.com",
-      "firstSeenAt": "2026-07-26T09:03:30.004Z",
-      "sources": [
-        "2channeler-list"
       ]
     },
     {
@@ -3909,22 +3754,6 @@
       "sources": [
         "2ch-c-sites",
         "moudamepo-list"
-      ]
-    },
-    {
-      "url": "https://morupekodenaino.com/",
-      "host": "morupekodenaino.com",
-      "firstSeenAt": "2026-07-26T09:03:30.004Z",
-      "sources": [
-        "2channeler-list"
-      ]
-    },
-    {
-      "url": "https://mouneroyo.com/",
-      "host": "mouneroyo.com",
-      "firstSeenAt": "2026-07-26T09:03:30.004Z",
-      "sources": [
-        "2channeler-list"
       ]
     },
     {
@@ -4176,14 +4005,6 @@
       ]
     },
     {
-      "url": "https://naroumatome.com/",
-      "host": "naroumatome.com",
-      "firstSeenAt": "2026-07-26T09:03:30.004Z",
-      "sources": [
-        "2channeler-list"
-      ]
-    },
-    {
       "url": "https://neetyutaka.blog.jp/",
       "host": "neetyutaka.blog.jp",
       "firstSeenAt": "2026-12-08T06:06:49.110Z",
@@ -4280,14 +4101,6 @@
       ]
     },
     {
-      "url": "http://news-bomb.com/",
-      "host": "news-bomb.com",
-      "firstSeenAt": "2026-07-26T09:03:30.004Z",
-      "sources": [
-        "2channeler-list"
-      ]
-    },
-    {
       "url": "https://news-s.net/",
       "host": "news-s.net",
       "firstSeenAt": "2026-07-26T09:03:30.004Z",
@@ -4370,14 +4183,6 @@
       "firstSeenAt": "2026-07-26T09:03:30.004Z",
       "sources": [
         "wadaiantenna-blogs"
-      ]
-    },
-    {
-      "url": "http://nichijoukei.com/",
-      "host": "nichijoukei.com",
-      "firstSeenAt": "2026-07-26T09:03:30.004Z",
-      "sources": [
-        "2channeler-list"
       ]
     },
     {
@@ -4559,14 +4364,6 @@
       ]
     },
     {
-      "url": "http://oddzipang.com/",
-      "host": "oddzipang.com",
-      "firstSeenAt": "2026-07-26T09:03:30.004Z",
-      "sources": [
-        "2channeler-list"
-      ]
-    },
-    {
       "url": "https://oekaki-navi.blog.jp/",
       "host": "oekaki-navi.blog.jp",
       "firstSeenAt": "2026-06-14T10:07:41.065Z",
@@ -4574,14 +4371,6 @@
         "2ch-c-sites",
         "2channeler-list",
         "moudamepo-list"
-      ]
-    },
-    {
-      "url": "https://ohkashi.com/",
-      "host": "ohkashi.com",
-      "firstSeenAt": "2026-07-26T09:03:30.004Z",
-      "sources": [
-        "2channeler-list"
       ]
     },
     {
@@ -4607,6 +4396,7 @@
       "firstSeenAt": "2026-06-14T10:07:41.065Z",
       "sources": [
         "2ch-c-sites",
+        "5chmm-allpost",
         "moudamepo-list"
       ]
     },
@@ -4637,7 +4427,6 @@
       "firstSeenAt": "2026-06-14T10:12:56.631Z",
       "sources": [
         "2ch-c-sites",
-        "5chmm-allpost",
         "moudamepo-list",
         "nullpoantenna-blogs"
       ]
@@ -4717,14 +4506,6 @@
       "firstSeenAt": "2026-06-14T10:19:44.880Z",
       "sources": [
         "moudamepo-list"
-      ]
-    },
-    {
-      "url": "https://otaku5ch.com/",
-      "host": "otaku5ch.com",
-      "firstSeenAt": "2026-07-26T09:03:30.004Z",
-      "sources": [
-        "2channeler-list"
       ]
     },
     {
@@ -5355,14 +5136,6 @@
       ]
     },
     {
-      "url": "http://sfgidf.blog.jp/",
-      "host": "sfgidf.blog.jp",
-      "firstSeenAt": "2026-07-26T09:03:30.004Z",
-      "sources": [
-        "2channeler-list"
-      ]
-    },
-    {
       "url": "https://sh-arekore.com/",
       "host": "sh-arekore.com",
       "firstSeenAt": "2026-07-26T09:03:30.004Z",
@@ -5579,14 +5352,6 @@
       ]
     },
     {
-      "url": "https://sontaku.info/",
-      "host": "sontaku.info",
-      "firstSeenAt": "2026-07-26T09:03:30.004Z",
-      "sources": [
-        "2channeler-list"
-      ]
-    },
-    {
       "url": "https://sorekarano.blog.jp/",
       "host": "sorekarano.blog.jp",
       "firstSeenAt": "2026-06-14T10:12:56.631Z",
@@ -5659,14 +5424,6 @@
       ]
     },
     {
-      "url": "https://subculturejunkie.com/",
-      "host": "subculturejunkie.com",
-      "firstSeenAt": "2026-07-26T09:03:30.004Z",
-      "sources": [
-        "2channeler-list"
-      ]
-    },
-    {
       "url": "http://sukattojapan.com/",
       "host": "sukattojapan.com",
       "firstSeenAt": "2026-06-14T10:19:44.880Z",
@@ -5715,6 +5472,14 @@
       "firstSeenAt": "2026-06-14T10:11:57.184Z",
       "sources": [
         "moudamepo-list"
+      ]
+    },
+    {
+      "url": "https://suzu-pepe.blog.jp/",
+      "host": "suzu-pepe.blog.jp",
+      "firstSeenAt": "2026-12-12T09:36:59.534Z",
+      "sources": [
+        "5chmm-allpost"
       ]
     },
     {
@@ -5789,14 +5554,6 @@
       ]
     },
     {
-      "url": "https://taiwan-reaction.jp/",
-      "host": "taiwan-reaction.jp",
-      "firstSeenAt": "2026-07-26T09:03:30.004Z",
-      "sources": [
-        "2channeler-list"
-      ]
-    },
-    {
       "url": "https://tam.tchal.net/",
       "host": "tam.tchal.net",
       "firstSeenAt": "2026-06-14T10:19:44.880Z",
@@ -5810,7 +5567,6 @@
       "host": "tamakiti0912-blog.com",
       "firstSeenAt": "2026-06-14T10:19:44.880Z",
       "sources": [
-        "2channeler-list",
         "moudamepo-list"
       ]
     },
@@ -5821,14 +5577,6 @@
       "sources": [
         "2channeler-list",
         "moudamepo-list"
-      ]
-    },
-    {
-      "url": "https://tanoshii.youblog.jp/",
-      "host": "tanoshii.youblog.jp",
-      "firstSeenAt": "2026-07-26T09:03:30.004Z",
-      "sources": [
-        "2channeler-list"
       ]
     },
     {
@@ -6226,7 +5974,6 @@
       "sources": [
         "2ch-c-sites",
         "2channeler-list",
-        "5chmm-allpost",
         "moudamepo-list",
         "nullpoantenna-blogs"
       ]
@@ -6266,7 +6013,6 @@
         "2ch-c-sites",
         "2channeler-list",
         "2chmatome-sites",
-        "5chmm-allpost",
         "moudamepo-list",
         "newmatoan-posts",
         "nullpoantenna-blogs"
@@ -6307,14 +6053,6 @@
       "sources": [
         "2ch-c-sites",
         "moudamepo-list"
-      ]
-    },
-    {
-      "url": "https://vtmatome.com/",
-      "host": "vtmatome.com",
-      "firstSeenAt": "2026-07-26T09:03:30.004Z",
-      "sources": [
-        "2channeler-list"
       ]
     },
     {
@@ -6445,14 +6183,6 @@
       ]
     },
     {
-      "url": "https://weebu.info/",
-      "host": "weebu.info",
-      "firstSeenAt": "2026-07-26T09:03:30.004Z",
-      "sources": [
-        "2channeler-list"
-      ]
-    },
-    {
       "url": "http://workingnews.blog117.fc2.com/",
       "host": "workingnews.blog117.fc2.com",
       "firstSeenAt": "2026-07-26T09:03:30.004Z",
@@ -6516,14 +6246,6 @@
       "sources": [
         "2channeler-list",
         "moudamepo-list"
-      ]
-    },
-    {
-      "url": "https://www2.bikechannel.info/",
-      "host": "www2.bikechannel.info",
-      "firstSeenAt": "2026-07-26T09:03:30.004Z",
-      "sources": [
-        "2channeler-list"
       ]
     },
     {
@@ -6603,14 +6325,6 @@
     {
       "url": "http://yaku-plus.com/",
       "host": "yaku-plus.com",
-      "firstSeenAt": "2026-07-26T09:03:30.004Z",
-      "sources": [
-        "2channeler-list"
-      ]
-    },
-    {
-      "url": "https://yakyu-ban.blog.jp/",
-      "host": "yakyu-ban.blog.jp",
       "firstSeenAt": "2026-07-26T09:03:30.004Z",
       "sources": [
         "2channeler-list"
@@ -6731,14 +6445,6 @@
       "firstSeenAt": "2026-07-26T09:03:30.004Z",
       "sources": [
         "wadaiantenna-blogs"
-      ]
-    },
-    {
-      "url": "https://zapatosu.com/",
-      "host": "zapatosu.com",
-      "firstSeenAt": "2026-07-26T09:03:30.004Z",
-      "sources": [
-        "2channeler-list"
       ]
     },
     {

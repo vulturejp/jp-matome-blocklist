@@ -1,5 +1,5 @@
 ! Title: Japanese Matome Blog Blocklist for AdGuard
-! Last modified: 2026-12-11T09:14:52.875Z
+! Last modified: 2026-12-12T09:36:59.534Z
 ! Expires: 7 days
 ||1000mg.jp^
 ||2-carat.net^
@@ -21,7 +21,6 @@
 ||aatyu.livedoor.blog^
 ||abroadch.com^
 ||agemasen.com^
-||aichannell.blog.jp^
 ||airlinehonpo.blog.fc2.com^
 ||akankore.doorblog.jp^
 ||akb48matomemory.com^
@@ -41,7 +40,6 @@
 ||anicobin.ldblog.jp^
 ||anicomich.blog.jp^
 ||anige-sokuhouvip.com^
-||anigeman.net^
 ||anihatsu.com^
 ||animalch.net^
 ||animanch.com^
@@ -54,10 +52,8 @@
 ||aqours-wave.ldblog.jp^
 ||aramame.net^
 ||arceus-sokuho.com^
-||arugamama-soccer.com^
 ||asianoneta.blog.jp^
 ||asukyann.blog.jp^
-||at-archives.com^
 ||ayacnews2nd.com^
 ||ayamevip.com^
 ||ayanekaigai.com^
@@ -100,7 +96,6 @@
 ||car-room.blog.jp^
 ||carmulti.blog.jp^
 ||carp-matome.blog.jp^
-||carpmiru.com^
 ||cggekijo.blog.fc2.com^
 ||chaos2ch.com^
 ||cherio199.blog.fc2.com^
@@ -109,7 +104,6 @@
 ||chikakb.ldblog.jp^
 ||china-hannou.com^
 ||chitama.blog.jp^
-||chiwasoku.weblog.to^
 ||chojinnitoryu.com^
 ||chomagireko.blog.jp^
 ||chomangasokuho.blog.jp^
@@ -123,7 +117,6 @@
 ||cysoku.com^
 ||danseisama.com^
 ||dark-soku.blog.jp^
-||databall.blog.jp^
 ||datsuaron.blog.jp^
 ||db-gohan.blog.jp^
 ||de-baystars.jp^
@@ -159,7 +152,6 @@
 ||fesoku.net^
 ||ff14hikasensokuhou.com^
 ||ff14isgot.livedoor.blog^
-||ff14log.com^
 ||ff14net.2chblog.jp^
 ||fgonovum.com^
 ||fielderschoice.blog.jp^
@@ -203,7 +195,6 @@
 ||genshin-matomech.umadacchi.net^
 ||genshin-soku.com^
 ||geolog-book.com^
-||getgossip24.blog.jp^
 ||gfoodd.com^
 ||gia-chan.com^
 ||giants-news-sokuhou.com^
@@ -281,8 +272,6 @@
 ||iyaaaao.doorblog.jp^
 ||j-seiji.blog.jp^
 ||j2tsushin.blog.jp^
-||jacklog.doorblog.jp^
-||jannamusoku.com^
 ||japan-reaction-real.blogspot.com^
 ||japohan.net^
 ||jin115.com^
@@ -298,7 +287,6 @@
 ||ka9tougi.blog.jp^
 ||kabumatome.doorblog.jp^
 ||kai-nichi.com^
-||kaigai-japan.com^
 ||kaigai-matome.net^
 ||kaigai-nippon.com^
 ||kaigaihanno.net^
@@ -325,7 +313,6 @@
 ||kemochan.com^
 ||keokeoblog.net^
 ||keyakizaka1.blog.jp^
-||keyakizaka46dx.blog.jp^
 ||keyakizaka46matomemory.net^
 ||keyakizaka46matomerabo.com^
 ||kickoffjmaruwakari.blog.jp^
@@ -336,7 +323,6 @@
 ||kijorabu.com^
 ||kijosoku.com^
 ||kijosokuho.com^
-||kijoume.blog.jp^
 ||kijyomatome.com^
 ||kijyomita.com^
 ||kijyoryouran.livedoor.blog^
@@ -374,7 +360,6 @@
 ||kowakunotsubo.com^
 ||kurumachannel.com^
 ||kurusoku.com^
-||kyousake.net^
 ||kyousoku.net^
 ||kyukyoku-matome.com^
 ||kyuukaiou.ldblog.jp^
@@ -382,18 +367,15 @@
 ||latest-trendynews.com^
 ||lions-matome.com^
 ||livejupiter2.blog.jp^
-||lle1116.doorblog.jp^
 ||love-knowledge.com^
 ||lovelive-petitsoku.com^
 ||lovelive-ss.com^
 ||lovelivematocha.com^
-||lovelivesk.blog.jp^
 ||m-anime-kara.com^
 ||madodora-matome.com^
 ||magical-news.blog.jp^
 ||magunibo.blog.fc2.com^
 ||majikichi.com^
-||manga-to-anime.net^
 ||manga.itsys-tech.com^
 ||mangama.blog.jp^
 ||mangasokuhou.com^
@@ -426,7 +408,6 @@
 ||minigob-matome.blog.jp^
 ||minna-shitteta.com^
 ||mirishita.2chblog.jp^
-||mizuhonokuni2ch.com^
 ||moccosnoon.com^
 ||mochidosukoi.blog.jp^
 ||moe-vip.com^
@@ -443,8 +424,6 @@
 ||monst-sokuhou.blog.jp^
 ||monsterhunter-rise.blog.jp^
 ||morikinoko.com^
-||morupekodenaino.com^
-||mouneroyo.com^
 ||movie9820.com^
 ||movieeturan.blog.jp^
 ||movient.net^
@@ -473,7 +452,6 @@
 ||nansoku.com^
 ||nantuka.blog119.fc2.com^
 ||nanyakoresokuhou.com^
-||naroumatome.com^
 ||neetyutaka.blog.jp^
 ||negisoku.com^
 ||neko-news.blog.jp^
@@ -485,7 +463,6 @@
 ||netshogimatome.blog.fc2.com^
 ||new-game1101.com^
 ||newhoshu.blog.jp^
-||news-bomb.com^
 ||news-s.net^
 ||news-z.blog.jp^
 ||news.2chblog.jp^
@@ -496,7 +473,6 @@
 ||newsmana.com^
 ||newsoku.blog^
 ||nichij-fushig.com^
-||nichijoukei.com^
 ||nihonjinnanmin.com^
 ||nihonnonews.blog.jp^
 ||nijisanjinews.jp^
@@ -517,9 +493,7 @@
 ||nwknews.jp^
 ||nyankosokuho.com^
 ||ocsoku.com^
-||oddzipang.com^
 ||oekaki-navi.blog.jp^
-||ohkashi.com^
 ||oishiimatome.com^
 ||okashinahitobito.net^
 ||okusama-kijyo.com^
@@ -535,7 +509,6 @@
 ||orusoku.com^
 ||oryouri.2chblog.jp^
 ||oshiropro.blog.jp^
-||otaku5ch.com^
 ||otakumix.doorblog.jp^
 ||otanew.jp^
 ||oto-ch.net^
@@ -605,7 +578,6 @@
 ||serious.blog.jp^
 ||sexyfans.jp^
 ||sexytvcap.com^
-||sfgidf.blog.jp^
 ||sh-arekore.com^
 ||sharekowahompo.com^
 ||shiawasewalk.doorblog.jp^
@@ -631,7 +603,6 @@
 ||soccer-pride.com^
 ||soccer-time.net^
 ||sodajapan.com^
-||sontaku.info^
 ||sorekarano.blog.jp^
 ||sow.blog.jp^
 ||squallchannel.com^
@@ -640,13 +611,13 @@
 ||ss-station.2chblog.jp^
 ||ssbiyori.blog.fc2.com^
 ||ssimas72.blog.jp^
-||subculturejunkie.com^
 ||sukattojapan.com^
 ||sukina-news.com^
 ||sumaburayasan.com^
 ||suresuta.jp^
 ||suropachi-line.com^
 ||sutekinakijo.com^
+||suzu-pepe.blog.jp^
 ||suzusoku.blog.jp^
 ||switchsoku.com^
 ||syurabahazard.com^
@@ -655,11 +626,9 @@
 ||syurasan.com^
 ||tabinolog.com^
 ||taikankyohou.com^
-||taiwan-reaction.jp^
 ||tam.tchal.net^
 ||tamakiti0912-blog.com^
 ||tamaya-kaigai.com^
-||tanoshii.youblog.jp^
 ||tarosoku.com^
 ||tasogarech.blog.jp^
 ||techsoku.com^
@@ -713,7 +682,6 @@
 ||visual-matome.com^
 ||vsnp.net^
 ||vsponews.jp^
-||vtmatome.com^
 ||vtuber-matome-media.com^
 ||vtuber-matomeblog.com^
 ||vtuber-matomeruyon.blog.jp^
@@ -728,7 +696,6 @@
 ||watch-times.com^
 ||watch.visrepo.com^
 ||watch2chan.com^
-||weebu.info^
 ||workingnews.blog117.fc2.com^
 ||workingnews117.com^
 ||world-fusigi.net^
@@ -736,7 +703,6 @@
 ||world-study.jp^
 ||worldfn.net^
 ||worldreport8.com^
-||www2.bikechannel.info^
 ||xn---fate-grandorder-794ovb07b7ht176ef78bjy3dxb0g.com^
 ||xn--fgo-gh8fn72e.com^
 ||xn--o9j0bk1l6d1bnv1as45bb2j.com^
@@ -747,7 +713,6 @@
 ||yabaibaiku.com^
 ||yakiunoyakata.blog.jp^
 ||yaku-plus.com^
-||yakyu-ban.blog.jp^
 ||yakyuboz.blog.fc2.com^
 ||yaruobook.com^
 ||yaruomatomex.com^
@@ -761,7 +726,6 @@
 ||yurusoku-topics.blog.jp^
 ||yuukokunippon.com^
 ||yuuutunews66.com^
-||zapatosu.com^
 ||zch-vip.com^
 ||ziichan91.com^
 ||zombielove.net^
