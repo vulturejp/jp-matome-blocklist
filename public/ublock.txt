@@ -1,5 +1,5 @@
 ! Title: Japanese Matome Blog Blocklist
-! Last modified: 2026-12-13T07:34:25.922Z
+! Last modified: 2026-12-14T07:57:40.704Z
 ! Expires: 7 days
 ! Homepage: https://github.com/vulturejp/jp-matome-blocklist
 ||1000mg.jp^
@@ -52,7 +52,6 @@
 ||apexheadline.com^
 ||aqours-wave.ldblog.jp^
 ||arceus-sokuho.com^
-||asanosousaku.blog.jp^
 ||asianoneta.blog.jp^
 ||asukyann.blog.jp^
 ||ayacnews2nd.com^
@@ -323,7 +322,6 @@
 ||kijorabu.com^
 ||kijosoku.com^
 ||kijosokuho.com^
-||kijoume.blog.jp^
 ||kijyomatome.com^
 ||kijyomita.com^
 ||kijyoryouran.livedoor.blog^

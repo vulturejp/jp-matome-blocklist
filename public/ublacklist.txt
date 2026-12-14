@@ -48,7 +48,6 @@
 *://apexheadline.com/*
 *://aqours-wave.ldblog.jp/*
 *://arceus-sokuho.com/*
-*://asanosousaku.blog.jp/*
 *://asianoneta.blog.jp/*
 *://asukyann.blog.jp/*
 *://ayacnews2nd.com/*
@@ -319,7 +318,6 @@
 *://kijorabu.com/*
 *://kijosoku.com/*
 *://kijosokuho.com/*
-*://kijoume.blog.jp/*
 *://kijyomatome.com/*
 *://kijyomita.com/*
 *://kijyoryouran.livedoor.blog/*
