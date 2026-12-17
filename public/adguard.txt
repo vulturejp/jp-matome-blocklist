@@ -1,5 +1,5 @@
 ! Title: Japanese Matome Blog Blocklist for AdGuard
-! Last modified: 2026-12-16T08:36:07.855Z
+! Last modified: 2026-12-17T00:07:13.619Z
 ! Expires: 7 days
 ||1000mg.jp^
 ||2-carat.net^
@@ -21,7 +21,6 @@
 ||aatyu.livedoor.blog^
 ||abroadch.com^
 ||agemasen.com^
-||aichannell.blog.jp^
 ||airlinehonpo.blog.fc2.com^
 ||akankore.doorblog.jp^
 ||akb48matomemory.com^
@@ -42,17 +41,18 @@
 ||anicomich.blog.jp^
 ||anige-sokuhouvip.com^
 ||anihatsu.com^
+||animaction98.com^
 ||animalch.net^
 ||animanch.com^
 ||anime-no-umi.com^
 ||anime.logu.jp^
 ||animereact.hatenablog.com^
-||animesoku.com^
 ||anitubu.com^
 ||aobatushin-kankore.doorblog.jp^
 ||apexheadline.com^
 ||aqours-wave.ldblog.jp^
 ||arceus-sokuho.com^
+||asanosousaku.blog.jp^
 ||asianoneta.blog.jp^
 ||asukyann.blog.jp^
 ||ayacnews2nd.com^
@@ -255,6 +255,7 @@
 ||honobono-life.2chblog.jp^
 ||honyaku-channel.net^
 ||honyakualfa.blog.fc2.com^
+||honyakuclub.livedoor.blog^
 ||hosyusokuhou.jp^
 ||i2chmeijin.com^
 ||iikabumatome.blog.jp^
@@ -409,7 +410,6 @@
 ||minna-shitteta.com^
 ||mirishita.2chblog.jp^
 ||moccosnoon.com^
-||mochidosukoi.blog.jp^
 ||moe-vip.com^
 ||moeasia.net^
 ||moerunihon.blog.jp^
@@ -430,6 +430,7 @@
 ||moyugenn.com^
 ||ms-redesign.com^
 ||mudasure.com^
+||muhosoku.seesaa.blog^
 ||muryou-tanoshimu.com^
 ||mutyun.com^
 ||muvluvgg.blog.jp^
@@ -452,7 +453,6 @@
 ||nansoku.com^
 ||nantuka.blog119.fc2.com^
 ||nanyakoresokuhou.com^
-||neetyutaka.blog.jp^
 ||negisoku.com^
 ||neko-news.blog.jp^
 ||nekowan.com^
@@ -543,7 +543,6 @@
 ||prizzm.net^
 ||punpunpunta.livedoor.blog^
 ||rabitsokuhou.2chblog.jp^
-||raicomichan.com^
 ||ramen2ch.com^
 ||red4-kaigaimatome.com^
 ||reddit-matome.com^
@@ -588,6 +587,7 @@
 ||shitsumon-aru.net^
 ||shitsumonaru.com^
 ||shouginews.blog.jp^
+||shoyusui.blog.jp^
 ||shuraba-matome.com^
 ||sinemanomatome.com^
 ||sisitama.blog.jp^
@@ -616,6 +616,7 @@
 ||suresuta.jp^
 ||suropachi-line.com^
 ||sutekinakijo.com^
+||suzu-pepe.blog.jp^
 ||suzusoku.blog.jp^
 ||switchsoku.com^
 ||syurabahazard.com^
@@ -633,7 +634,6 @@
 ||thainokoe.com^
 ||tiugoku2nd.blog.jp^
 ||toku-log.com^
-||tokunaga-manga.blog.jp^
 ||toppogi-news.com^
 ||toraho.blog.jp^
 ||torasoku.blog.jp^
@@ -708,6 +708,7 @@
 ||xs278233.xsrv.jp^
 ||xxxkikimimixxx.blog.fc2.com^
 ||yabaibaiku.com^
+||yagov30.com^
 ||yakiunoyakata.blog.jp^
 ||yaku-plus.com^
 ||yakyuboz.blog.fc2.com^
