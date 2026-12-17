@@ -1,5 +1,5 @@
 ! Title: Japanese Matome Blog Blocklist for AdGuard
-! Last modified: 2026-12-17T00:07:13.619Z
+! Last modified: 2026-12-17T22:07:38.110Z
 ! Expires: 7 days
 ||1000mg.jp^
 ||2-carat.net^
@@ -52,7 +52,6 @@
 ||apexheadline.com^
 ||aqours-wave.ldblog.jp^
 ||arceus-sokuho.com^
-||asanosousaku.blog.jp^
 ||asianoneta.blog.jp^
 ||asukyann.blog.jp^
 ||ayacnews2nd.com^
@@ -200,7 +199,6 @@
 ||giants-news-sokuhou.com^
 ||giants-news.com^
 ||ginjimasu.blog.jp^
-||ginnga.blog.jp^
 ||girlsreport.net^
 ||girlsvip-matome.com^
 ||global-matome.com^
@@ -237,6 +235,7 @@
 ||henshin-hero.com^
 ||hero-news.com^
 ||hetare7days.blog.fc2.com^
+||heyheyheyko.blog.jp^
 ||highfashionmens.com^
 ||himasoku.com^
 ||himayomi.com^
@@ -439,6 +438,7 @@
 ||na2ka4.blog.fc2.com^
 ||naekumasakura.blog.jp^
 ||nagooka.net^
+||nanahushi77.livedoor.blog^
 ||nandemo-uketori.com^
 ||nanj-mangabu.com^
 ||nanj-push.blog.jp^
@@ -463,6 +463,7 @@
 ||netshogimatome.blog.fc2.com^
 ||new-game1101.com^
 ||newhoshu.blog.jp^
+||news-buzz1.com^
 ||news-s.net^
 ||news-z.blog.jp^
 ||news.2chblog.jp^
@@ -610,13 +611,13 @@
 ||ss-station.2chblog.jp^
 ||ssbiyori.blog.fc2.com^
 ||ssimas72.blog.jp^
+||sugaaanuma.livedoor.blog^
 ||sukattojapan.com^
 ||sukina-news.com^
 ||sumaburayasan.com^
 ||suresuta.jp^
 ||suropachi-line.com^
 ||sutekinakijo.com^
-||suzu-pepe.blog.jp^
 ||suzusoku.blog.jp^
 ||switchsoku.com^
 ||syurabahazard.com^
@@ -637,6 +638,7 @@
 ||toppogi-news.com^
 ||toraho.blog.jp^
 ||torasoku.blog.jp^
+||torazirou7.doorblog.jp^
 ||totalmatomedia.blog.fc2.com^
 ||totalwar.doorblog.jp^
 ||toushichannel.net^
