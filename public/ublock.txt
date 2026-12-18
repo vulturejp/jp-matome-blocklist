@@ -1,5 +1,5 @@
 ! Title: Japanese Matome Blog Blocklist
-! Last modified: 2026-12-17T22:07:38.110Z
+! Last modified: 2026-12-18T22:00:56.029Z
 ! Expires: 7 days
 ! Homepage: https://github.com/vulturejp/jp-matome-blocklist
 ||1000mg.jp^
@@ -22,6 +22,7 @@
 ||aatyu.livedoor.blog^
 ||abroadch.com^
 ||agemasen.com^
+||aichannell.blog.jp^
 ||airlinehonpo.blog.fc2.com^
 ||akankore.doorblog.jp^
 ||akb48matomemory.com^
@@ -257,6 +258,7 @@
 ||honyakualfa.blog.fc2.com^
 ||honyakuclub.livedoor.blog^
 ||hosyusokuhou.jp^
+||husky-senpai.blog.jp^
 ||i2chmeijin.com^
 ||iikabumatome.blog.jp^
 ||ikarishintou.com^
@@ -324,6 +326,7 @@
 ||kijorabu.com^
 ||kijosoku.com^
 ||kijosokuho.com^
+||kijoume.blog.jp^
 ||kijyomatome.com^
 ||kijyomita.com^
 ||kijyoryouran.livedoor.blog^
@@ -410,6 +413,7 @@
 ||minna-shitteta.com^
 ||mirishita.2chblog.jp^
 ||moccosnoon.com^
+||mochidosukoi.blog.jp^
 ||moe-vip.com^
 ||moeasia.net^
 ||moerunihon.blog.jp^
@@ -437,9 +441,7 @@
 ||mykeibamemory.blog.fc2.com^
 ||mylife.2chblog.jp^
 ||na2ka4.blog.fc2.com^
-||naekumasakura.blog.jp^
 ||nagooka.net^
-||nanahushi77.livedoor.blog^
 ||nandemo-uketori.com^
 ||nanj-mangabu.com^
 ||nanj-push.blog.jp^
@@ -464,7 +466,6 @@
 ||netshogimatome.blog.fc2.com^
 ||new-game1101.com^
 ||newhoshu.blog.jp^
-||news-buzz1.com^
 ||news-s.net^
 ||news-z.blog.jp^
 ||news.2chblog.jp^
@@ -612,7 +613,6 @@
 ||ss-station.2chblog.jp^
 ||ssbiyori.blog.fc2.com^
 ||ssimas72.blog.jp^
-||sugaaanuma.livedoor.blog^
 ||sukattojapan.com^
 ||sukina-news.com^
 ||sumaburayasan.com^
@@ -639,7 +639,6 @@
 ||toppogi-news.com^
 ||toraho.blog.jp^
 ||torasoku.blog.jp^
-||torazirou7.doorblog.jp^
 ||totalmatomedia.blog.fc2.com^
 ||totalwar.doorblog.jp^
 ||toushichannel.net^
