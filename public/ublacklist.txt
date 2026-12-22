@@ -407,6 +407,7 @@
 *://minna-shitteta.com/*
 *://mirishita.2chblog.jp/*
 *://moccosnoon.com/*
+*://mochidosukoi.blog.jp/*
 *://moe-vip.com/*
 *://moeasia.net/*
 *://moerunihon.blog.jp/*
@@ -450,6 +451,7 @@
 *://nansoku.com/*
 *://nantuka.blog119.fc2.com/*
 *://nanyakoresokuhou.com/*
+*://neetyutaka.blog.jp/*
 *://negisoku.com/*
 *://neko-news.blog.jp/*
 *://nekowan.com/*
@@ -540,6 +542,7 @@
 *://prizzm.net/*
 *://punpunpunta.livedoor.blog/*
 *://rabitsokuhou.2chblog.jp/*
+*://raicomichan.com/*
 *://ramen2ch.com/*
 *://red4-kaigaimatome.com/*
 *://reddit-matome.com/*
@@ -584,7 +587,6 @@
 *://shitsumon-aru.net/*
 *://shitsumonaru.com/*
 *://shouginews.blog.jp/*
-*://shoyusui.blog.jp/*
 *://shuraba-matome.com/*
 *://sinemanomatome.com/*
 *://sisitama.blog.jp/*
@@ -607,7 +609,6 @@
 *://ss-station.2chblog.jp/*
 *://ssbiyori.blog.fc2.com/*
 *://ssimas72.blog.jp/*
-*://sugaaanuma.livedoor.blog/*
 *://sukattojapan.com/*
 *://sukina-news.com/*
 *://sumaburayasan.com/*
@@ -632,6 +633,7 @@
 *://thainokoe.com/*
 *://tiugoku2nd.blog.jp/*
 *://toku-log.com/*
+*://tokunaga-manga.blog.jp/*
 *://toppogi-news.com/*
 *://toraho.blog.jp/*
 *://torasoku.blog.jp/*
@@ -706,7 +708,6 @@
 *://xs278233.xsrv.jp/*
 *://xxxkikimimixxx.blog.fc2.com/*
 *://yabaibaiku.com/*
-*://yagov30.com/*
 *://yakiunoyakata.blog.jp/*
 *://yaku-plus.com/*
 *://yakyuboz.blog.fc2.com/*
