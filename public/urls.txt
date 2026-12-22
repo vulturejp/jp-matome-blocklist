@@ -253,7 +253,6 @@ https://honyaku-channel.net/
 http://honyakualfa.blog.fc2.com/
 https://honyakuclub.livedoor.blog/
 https://hosyusokuhou.jp/
-https://husky-senpai.blog.jp/
 https://i2chmeijin.com/
 http://iikabumatome.blog.jp/
 https://ikarishintou.com/
@@ -294,7 +293,7 @@ https://kaigaiwelcome.com/
 https://kaikore.blogspot.com/
 http://kaikoswitch.blog.jp/
 https://kaisupo.com/
-http://kanasoku.info/
+https://kanasoku.info/
 https://kancolle.doorblog.jp/
 https://kandatasokuho.com/
 https://kandonippon.com/
@@ -408,7 +407,6 @@ http://minigob-matome.blog.jp/
 https://minna-shitteta.com/
 https://mirishita.2chblog.jp/
 https://moccosnoon.com/
-https://mochidosukoi.blog.jp/
 http://moe-vip.com/
 https://moeasia.net/
 https://moerunihon.blog.jp/
@@ -542,7 +540,6 @@ https://precurematome.com/
 https://prizzm.net/
 https://punpunpunta.livedoor.blog/
 https://rabitsokuhou.2chblog.jp/
-https://raicomichan.com/
 http://ramen2ch.com/
 https://red4-kaigaimatome.com/
 https://reddit-matome.com/
@@ -610,12 +607,14 @@ http://ss-letgogo.blog.jp/
 http://ss-station.2chblog.jp/
 http://ssbiyori.blog.fc2.com/
 http://ssimas72.blog.jp/
+https://sugaaanuma.livedoor.blog/
 http://sukattojapan.com/
 https://sukina-news.com/
 http://sumaburayasan.com/
 https://suresuta.jp/
 https://suropachi-line.com/
 http://sutekinakijo.com/
+https://suzu-pepe.blog.jp/
 https://suzusoku.blog.jp/
 https://switchsoku.com/
 http://syurabahazard.com/
