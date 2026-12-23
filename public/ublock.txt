@@ -1,5 +1,5 @@
 ! Title: Japanese Matome Blog Blocklist
-! Last modified: 2026-12-22T23:09:46.513Z
+! Last modified: 2026-12-23T22:59:09.616Z
 ! Expires: 7 days
 ! Homepage: https://github.com/vulturejp/jp-matome-blocklist
 ||1000mg.jp^
@@ -48,7 +48,6 @@
 ||anime-no-umi.com^
 ||anime.logu.jp^
 ||animereact.hatenablog.com^
-||animesoku.com^
 ||anitubu.com^
 ||aobatushin-kankore.doorblog.jp^
 ||apexheadline.com^
@@ -369,6 +368,7 @@
 ||latest-trendynews.com^
 ||lions-matome.com^
 ||livejupiter2.blog.jp^
+||lle1116.doorblog.jp^
 ||love-knowledge.com^
 ||lovelive-petitsoku.com^
 ||lovelive-ss.com^
@@ -411,7 +411,6 @@
 ||minna-shitteta.com^
 ||mirishita.2chblog.jp^
 ||moccosnoon.com^
-||mochidosukoi.blog.jp^
 ||moe-vip.com^
 ||moeasia.net^
 ||moerunihon.blog.jp^
@@ -439,6 +438,7 @@
 ||mykeibamemory.blog.fc2.com^
 ||mylife.2chblog.jp^
 ||na2ka4.blog.fc2.com^
+||naekumasakura.blog.jp^
 ||nagooka.net^
 ||nanahushi77.livedoor.blog^
 ||nandemo-uketori.com^
@@ -455,7 +455,6 @@
 ||nansoku.com^
 ||nantuka.blog119.fc2.com^
 ||nanyakoresokuhou.com^
-||neetyutaka.blog.jp^
 ||negisoku.com^
 ||neko-news.blog.jp^
 ||nekowan.com^
@@ -546,7 +545,6 @@
 ||prizzm.net^
 ||punpunpunta.livedoor.blog^
 ||rabitsokuhou.2chblog.jp^
-||raicomichan.com^
 ||ramen2ch.com^
 ||red4-kaigaimatome.com^
 ||reddit-matome.com^
@@ -591,6 +589,7 @@
 ||shitsumon-aru.net^
 ||shitsumonaru.com^
 ||shouginews.blog.jp^
+||shoyusui.blog.jp^
 ||shuraba-matome.com^
 ||sinemanomatome.com^
 ||sisitama.blog.jp^
@@ -637,7 +636,6 @@
 ||thainokoe.com^
 ||tiugoku2nd.blog.jp^
 ||toku-log.com^
-||tokunaga-manga.blog.jp^
 ||toppogi-news.com^
 ||toraho.blog.jp^
 ||torasoku.blog.jp^
@@ -712,6 +710,7 @@
 ||xs278233.xsrv.jp^
 ||xxxkikimimixxx.blog.fc2.com^
 ||yabaibaiku.com^
+||yagov30.com^
 ||yakiunoyakata.blog.jp^
 ||yaku-plus.com^
 ||yakyuboz.blog.fc2.com^
