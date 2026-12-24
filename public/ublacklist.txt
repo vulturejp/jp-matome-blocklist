@@ -232,6 +232,7 @@
 *://henshin-hero.com/*
 *://hero-news.com/*
 *://hetare7days.blog.fc2.com/*
+*://heyheyheyko.blog.jp/*
 *://highfashionmens.com/*
 *://himasoku.com/*
 *://himayomi.com/*
@@ -436,7 +437,6 @@
 *://na2ka4.blog.fc2.com/*
 *://naekumasakura.blog.jp/*
 *://nagooka.net/*
-*://nanahushi77.livedoor.blog/*
 *://nandemo-uketori.com/*
 *://nanj-mangabu.com/*
 *://nanj-push.blog.jp/*
@@ -706,7 +706,6 @@
 *://xs278233.xsrv.jp/*
 *://xxxkikimimixxx.blog.fc2.com/*
 *://yabaibaiku.com/*
-*://yagov30.com/*
 *://yakiunoyakata.blog.jp/*
 *://yaku-plus.com/*
 *://yakyuboz.blog.fc2.com/*
