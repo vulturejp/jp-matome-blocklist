@@ -1,5 +1,5 @@
 ! Title: Japanese Matome Blog Blocklist
-! Last modified: 2026-12-24T22:57:56.689Z
+! Last modified: 2026-12-25T22:57:59.800Z
 ! Expires: 7 days
 ! Homepage: https://github.com/vulturejp/jp-matome-blocklist
 ||1000mg.jp^
@@ -142,6 +142,7 @@
 ||ebitsu.net^
 ||eigotoka.com^
 ||elephant.2chblog.jp^
+||eromanga.net^
 ||esoku-rakuteneagles.net^
 ||esusokuhou.blog.jp^
 ||everydayissunday.livedoor.blog^
@@ -369,7 +370,6 @@
 ||latest-trendynews.com^
 ||lions-matome.com^
 ||livejupiter2.blog.jp^
-||lle1116.doorblog.jp^
 ||love-knowledge.com^
 ||lovelive-petitsoku.com^
 ||lovelive-ss.com^
@@ -439,7 +439,6 @@
 ||mykeibamemory.blog.fc2.com^
 ||mylife.2chblog.jp^
 ||na2ka4.blog.fc2.com^
-||naekumasakura.blog.jp^
 ||nagooka.net^
 ||nandemo-uketori.com^
 ||nanj-mangabu.com^
@@ -612,6 +611,7 @@
 ||ss-station.2chblog.jp^
 ||ssbiyori.blog.fc2.com^
 ||ssimas72.blog.jp^
+||sugaaanuma.livedoor.blog^
 ||sukattojapan.com^
 ||sukina-news.com^
 ||sumaburayasan.com^
@@ -710,6 +710,7 @@
 ||xs278233.xsrv.jp^
 ||xxxkikimimixxx.blog.fc2.com^
 ||yabaibaiku.com^
+||yagov30.com^
 ||yakiunoyakata.blog.jp^
 ||yaku-plus.com^
 ||yakyuboz.blog.fc2.com^

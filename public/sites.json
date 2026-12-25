@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T22:57:56.689Z",
+  "generatedAt": "2026-12-25T22:57:59.800Z",
   "sites": [
     {
       "url": "https://1000mg.jp/",
@@ -1235,6 +1235,14 @@
       ]
     },
     {
+      "url": "https://eromanga.net/",
+      "host": "eromanga.net",
+      "firstSeenAt": "2026-12-25T22:57:59.800Z",
+      "sources": [
+        "2chmatome-sites"
+      ]
+    },
+    {
       "url": "https://esoku-rakuteneagles.net/",
       "host": "esoku-rakuteneagles.net",
       "firstSeenAt": "2026-07-26T09:03:30.004Z",
@@ -1770,6 +1778,7 @@
       "sources": [
         "2ch-c-sites",
         "2channeler-list",
+        "5chmm-allpost",
         "moudamepo-list"
       ]
     },
@@ -3026,6 +3035,7 @@
       "host": "kitizawa.com",
       "firstSeenAt": "2026-06-14T10:19:44.880Z",
       "sources": [
+        "5chmm-allpost",
         "moudamepo-list"
       ]
     },
@@ -3262,14 +3272,6 @@
         "2ch-c-sites",
         "moudamepo-list",
         "nullpoantenna-blogs"
-      ]
-    },
-    {
-      "url": "https://lle1116.doorblog.jp/",
-      "host": "lle1116.doorblog.jp",
-      "firstSeenAt": "2026-12-23T22:59:09.616Z",
-      "sources": [
-        "5chmm-allpost"
       ]
     },
     {
@@ -3604,6 +3606,7 @@
       "firstSeenAt": "2026-06-14T10:19:44.880Z",
       "sources": [
         "2chmatome-sites",
+        "5chmm-allpost",
         "moudamepo-list",
         "nullpoantenna-blogs"
       ]
@@ -3871,14 +3874,6 @@
       "url": "http://na2ka4.blog.fc2.com/",
       "host": "na2ka4.blog.fc2.com",
       "firstSeenAt": "2026-07-26T09:03:30.004Z",
-      "sources": [
-        "5chmm-allpost"
-      ]
-    },
-    {
-      "url": "https://naekumasakura.blog.jp/",
-      "host": "naekumasakura.blog.jp",
-      "firstSeenAt": "2026-12-23T22:59:09.616Z",
       "sources": [
         "5chmm-allpost"
       ]
@@ -4432,7 +4427,6 @@
       "firstSeenAt": "2026-06-14T10:12:56.631Z",
       "sources": [
         "2ch-c-sites",
-        "5chmm-allpost",
         "moudamepo-list",
         "nullpoantenna-blogs"
       ]
@@ -5422,6 +5416,14 @@
       ]
     },
     {
+      "url": "https://sugaaanuma.livedoor.blog/",
+      "host": "sugaaanuma.livedoor.blog",
+      "firstSeenAt": "2026-12-25T22:57:59.800Z",
+      "sources": [
+        "5chmm-allpost"
+      ]
+    },
+    {
       "url": "http://sukattojapan.com/",
       "host": "sukattojapan.com",
       "firstSeenAt": "2026-06-14T10:19:44.880Z",
@@ -5943,6 +5945,7 @@
       "firstSeenAt": "2026-06-14T10:12:56.631Z",
       "sources": [
         "2ch-c-sites",
+        "5chmm-allpost",
         "moudamepo-list",
         "nullpoantenna-blogs"
       ]
@@ -5994,6 +5997,7 @@
         "2ch-c-sites",
         "2channeler-list",
         "2chmatome-sites",
+        "5chmm-allpost",
         "moudamepo-list",
         "newmatoan-posts",
         "nullpoantenna-blogs"
@@ -6293,6 +6297,14 @@
       "firstSeenAt": "2026-07-26T09:03:30.004Z",
       "sources": [
         "2channeler-list"
+      ]
+    },
+    {
+      "url": "https://yagov30.com/",
+      "host": "yagov30.com",
+      "firstSeenAt": "2026-12-25T22:57:59.800Z",
+      "sources": [
+        "5chmm-allpost"
       ]
     },
     {
