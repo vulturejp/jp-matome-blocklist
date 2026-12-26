@@ -44,6 +44,7 @@ https://animanch.com/
 https://anime-no-umi.com/
 https://anime.logu.jp/
 https://animereact.hatenablog.com/
+http://animesoku.com/
 https://anitubu.com/
 https://aobatushin-kankore.doorblog.jp/
 http://apexheadline.com/
@@ -233,7 +234,6 @@ http://helloprojects.seesaa.net/
 https://henshin-hero.com/
 http://hero-news.com/
 https://hetare7days.blog.fc2.com/
-https://heyheyheyko.blog.jp/
 https://highfashionmens.com/
 http://himasoku.com/
 https://himayomi.com/
@@ -254,6 +254,7 @@ https://honyaku-channel.net/
 http://honyakualfa.blog.fc2.com/
 https://honyakuclub.livedoor.blog/
 https://hosyusokuhou.jp/
+https://husky-senpai.blog.jp/
 https://i2chmeijin.com/
 http://iikabumatome.blog.jp/
 https://ikarishintou.com/
@@ -322,6 +323,7 @@ http://kijonotakuhaibin.com/
 http://kijorabu.com/
 http://kijosoku.com/
 https://kijosokuho.com/
+https://kijoume.blog.jp/
 https://kijyomatome.com/
 http://kijyomita.com/
 http://kijyoryouran.livedoor.blog/
@@ -344,7 +346,6 @@ https://koakinai.livedoor.blog/
 http://kokopyon.net/
 http://kokuani.blog.jp/
 http://kokunanmonomousu.com/
-https://konatakona.blog.jp/
 http://konkatsuchan.doorblog.jp/
 https://konkatu-kekkon.blog.jp/
 https://konnanewsnidekuwashita.com/
@@ -540,6 +541,7 @@ https://precurematome.com/
 https://prizzm.net/
 https://punpunpunta.livedoor.blog/
 https://rabitsokuhou.2chblog.jp/
+https://raicomichan.com/
 http://ramen2ch.com/
 https://red4-kaigaimatome.com/
 https://reddit-matome.com/
@@ -607,14 +609,12 @@ http://ss-letgogo.blog.jp/
 http://ss-station.2chblog.jp/
 http://ssbiyori.blog.fc2.com/
 http://ssimas72.blog.jp/
-https://sugaaanuma.livedoor.blog/
 http://sukattojapan.com/
 https://sukina-news.com/
 http://sumaburayasan.com/
 https://suresuta.jp/
 https://suropachi-line.com/
 http://sutekinakijo.com/
-https://suzu-pepe.blog.jp/
 https://suzusoku.blog.jp/
 https://switchsoku.com/
 http://syurabahazard.com/
@@ -632,6 +632,7 @@ http://teyvatsokuho.com/
 https://thainokoe.com/
 https://tiugoku2nd.blog.jp/
 https://toku-log.com/
+https://tokunaga-manga.blog.jp/
 https://toppogi-news.com/
 https://toraho.blog.jp/
 https://torasoku.blog.jp/

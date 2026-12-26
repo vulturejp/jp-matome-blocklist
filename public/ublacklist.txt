@@ -44,6 +44,7 @@
 *://anime-no-umi.com/*
 *://anime.logu.jp/*
 *://animereact.hatenablog.com/*
+*://animesoku.com/*
 *://anitubu.com/*
 *://aobatushin-kankore.doorblog.jp/*
 *://apexheadline.com/*
@@ -233,7 +234,6 @@
 *://henshin-hero.com/*
 *://hero-news.com/*
 *://hetare7days.blog.fc2.com/*
-*://heyheyheyko.blog.jp/*
 *://highfashionmens.com/*
 *://himasoku.com/*
 *://himayomi.com/*
@@ -254,6 +254,7 @@
 *://honyakualfa.blog.fc2.com/*
 *://honyakuclub.livedoor.blog/*
 *://hosyusokuhou.jp/*
+*://husky-senpai.blog.jp/*
 *://i2chmeijin.com/*
 *://iikabumatome.blog.jp/*
 *://ikarishintou.com/*
@@ -322,6 +323,7 @@
 *://kijorabu.com/*
 *://kijosoku.com/*
 *://kijosokuho.com/*
+*://kijoume.blog.jp/*
 *://kijyomatome.com/*
 *://kijyomita.com/*
 *://kijyoryouran.livedoor.blog/*
@@ -344,7 +346,6 @@
 *://kokopyon.net/*
 *://kokuani.blog.jp/*
 *://kokunanmonomousu.com/*
-*://konatakona.blog.jp/*
 *://konkatsuchan.doorblog.jp/*
 *://konkatu-kekkon.blog.jp/*
 *://konnanewsnidekuwashita.com/*
@@ -540,6 +541,7 @@
 *://prizzm.net/*
 *://punpunpunta.livedoor.blog/*
 *://rabitsokuhou.2chblog.jp/*
+*://raicomichan.com/*
 *://ramen2ch.com/*
 *://red4-kaigaimatome.com/*
 *://reddit-matome.com/*
@@ -607,14 +609,12 @@
 *://ss-station.2chblog.jp/*
 *://ssbiyori.blog.fc2.com/*
 *://ssimas72.blog.jp/*
-*://sugaaanuma.livedoor.blog/*
 *://sukattojapan.com/*
 *://sukina-news.com/*
 *://sumaburayasan.com/*
 *://suresuta.jp/*
 *://suropachi-line.com/*
 *://sutekinakijo.com/*
-*://suzu-pepe.blog.jp/*
 *://suzusoku.blog.jp/*
 *://switchsoku.com/*
 *://syurabahazard.com/*
@@ -632,6 +632,7 @@
 *://thainokoe.com/*
 *://tiugoku2nd.blog.jp/*
 *://toku-log.com/*
+*://tokunaga-manga.blog.jp/*
 *://toppogi-news.com/*
 *://toraho.blog.jp/*
 *://torasoku.blog.jp/*
