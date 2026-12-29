@@ -18,7 +18,6 @@
 *://aatyu.livedoor.blog/*
 *://abroadch.com/*
 *://agemasen.com/*
-*://aichannell.blog.jp/*
 *://airlinehonpo.blog.fc2.com/*
 *://akankore.doorblog.jp/*
 *://akb48matomemory.com/*
@@ -45,12 +44,12 @@
 *://anime-no-umi.com/*
 *://anime.logu.jp/*
 *://animereact.hatenablog.com/*
-*://animesoku.com/*
 *://anitubu.com/*
 *://aobatushin-kankore.doorblog.jp/*
 *://apexheadline.com/*
 *://aqours-wave.ldblog.jp/*
 *://arceus-sokuho.com/*
+*://asanosousaku.blog.jp/*
 *://asianoneta.blog.jp/*
 *://asukyann.blog.jp/*
 *://ayacnews2nd.com/*
@@ -256,7 +255,6 @@
 *://honyakualfa.blog.fc2.com/*
 *://honyakuclub.livedoor.blog/*
 *://hosyusokuhou.jp/*
-*://husky-senpai.blog.jp/*
 *://i2chmeijin.com/*
 *://iikabumatome.blog.jp/*
 *://ikarishintou.com/*
@@ -411,6 +409,7 @@
 *://minna-shitteta.com/*
 *://mirishita.2chblog.jp/*
 *://moccosnoon.com/*
+*://mochidosukoi.blog.jp/*
 *://moe-vip.com/*
 *://moeasia.net/*
 *://moerunihon.blog.jp/*
@@ -617,6 +616,7 @@
 *://suresuta.jp/*
 *://suropachi-line.com/*
 *://sutekinakijo.com/*
+*://suzu-pepe.blog.jp/*
 *://suzusoku.blog.jp/*
 *://switchsoku.com/*
 *://syurabahazard.com/*
@@ -708,7 +708,6 @@
 *://xs278233.xsrv.jp/*
 *://xxxkikimimixxx.blog.fc2.com/*
 *://yabaibaiku.com/*
-*://yagov30.com/*
 *://yakiunoyakata.blog.jp/*
 *://yaku-plus.com/*
 *://yakyuboz.blog.fc2.com/*
