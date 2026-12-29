@@ -1,5 +1,5 @@
 ! Title: Japanese Matome Blog Blocklist
-! Last modified: 2026-12-29T01:55:53.891Z
+! Last modified: 2026-12-29T23:41:09.199Z
 ! Expires: 7 days
 ! Homepage: https://github.com/vulturejp/jp-matome-blocklist
 ||1000mg.jp^
@@ -53,7 +53,6 @@
 ||apexheadline.com^
 ||aqours-wave.ldblog.jp^
 ||arceus-sokuho.com^
-||asanosousaku.blog.jp^
 ||asianoneta.blog.jp^
 ||asukyann.blog.jp^
 ||ayacnews2nd.com^
@@ -259,6 +258,7 @@
 ||honyakualfa.blog.fc2.com^
 ||honyakuclub.livedoor.blog^
 ||hosyusokuhou.jp^
+||husky-senpai.blog.jp^
 ||i2chmeijin.com^
 ||iikabumatome.blog.jp^
 ||ikarishintou.com^
@@ -413,7 +413,6 @@
 ||minna-shitteta.com^
 ||mirishita.2chblog.jp^
 ||moccosnoon.com^
-||mochidosukoi.blog.jp^
 ||moe-vip.com^
 ||moeasia.net^
 ||moerunihon.blog.jp^
@@ -442,7 +441,6 @@
 ||mylife.2chblog.jp^
 ||na2ka4.blog.fc2.com^
 ||nagooka.net^
-||nanahushi77.livedoor.blog^
 ||nandemo-uketori.com^
 ||nanj-mangabu.com^
 ||nanj-push.blog.jp^
@@ -614,6 +612,7 @@
 ||ss-station.2chblog.jp^
 ||ssbiyori.blog.fc2.com^
 ||ssimas72.blog.jp^
+||sugaaanuma.livedoor.blog^
 ||sukattojapan.com^
 ||sukina-news.com^
 ||sumaburayasan.com^
@@ -712,6 +711,7 @@
 ||xs278233.xsrv.jp^
 ||xxxkikimimixxx.blog.fc2.com^
 ||yabaibaiku.com^
+||yagov30.com^
 ||yakiunoyakata.blog.jp^
 ||yaku-plus.com^
 ||yakyuboz.blog.fc2.com^
