@@ -1,5 +1,5 @@
 ! Title: Japanese Matome Blog Blocklist for AdGuard
-! Last modified: 2026-12-31T23:38:38.842Z
+! Last modified: 2027-01-01T23:41:28.888Z
 ! Expires: 7 days
 ||1000mg.jp^
 ||2-carat.net^
